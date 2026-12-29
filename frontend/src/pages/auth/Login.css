@@ -1,0 +1,105 @@
+
+/* Login Container */
+
+.login-container {
+  min-height: 100vh;
+  background: #f5f6fa;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 16px;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 440px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 18px;
+  border: 1px solid #eeeeF2;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.04);
+}
+
+.login-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.login-logo-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8539ed, #5920c5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.login-logo h3 {
+  margin: 0;
+  color: #171717;
+}
+
+.login-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-heading h2 {
+  margin-bottom: 8px;
+  color: #171717;
+}
+
+
+.login-card .ant-form-item-label > label {
+  font-weight: 600;
+  color: #333333;
+}
+
+.login-card .ant-input-affix-wrapper {
+  border-radius: 9px;
+}
+
+.login-card .ant-input-affix-wrapper:hover,
+.login-card .ant-input-affix-wrapper-focused {
+  border-color: #6825d9;
+}
+
+.login-options a,
+.login-register a {
+  color: #6825d9;
+  font-weight: 600;
+}
+
+.login-options a:hover,
+.login-register a:hover {
+  color: #5420b0;
+}
+
+.login-button {
+  height: 46px;
+  border-radius: 9px;
+  background: #6825d9;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(104, 37, 217, 0.15);
+}
+
+.login-button:hover {
+  background: #5420b0 !important;
+}
+
+/* Register */
+.login-register {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+}
