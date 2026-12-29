@@ -36,7 +36,7 @@ app.use("/api", userRoute);
 app.use("/api", projectRoute);
 app.use("/api", taskRoute);
 
-app.use("/api", projectRoute);
+// app.use("/api", projectRoute);
 
 // Server
 const PORT = process.env.PORT || 4000;

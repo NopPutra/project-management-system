@@ -10,7 +10,7 @@ exports.register = async (req, res) => {
     // Check If The Input Fields are Valid
     if (!full_name || !email || !password) {
       return res.status(400).json({
-        message: "Please fill in all required fiels",
+        message: "Please fill in all required fields",
       });
     }
 
@@ -31,7 +31,6 @@ exports.register = async (req, res) => {
       email,
       password: hashedPassword,
       role: "Team Member",
-      manager: req.user._id,
     });
     await newUser.save();
     return res.status(201).json({
